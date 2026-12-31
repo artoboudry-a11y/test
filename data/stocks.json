@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:42:45.116Z",
+ "updatedAt": "2026-12-31T20:45:04.292Z",
  "source": "TradingView (cours différés ~15 min)",
  "count": 30,
  "errors": [],
@@ -9,10 +9,10 @@
    "name": "Broadcom",
    "market": "US",
    "cur": "$",
-   "price": 393.69,
-   "changePct": -1.08,
+   "price": 388.8,
+   "changePct": -1.24,
    "lastDate": "2026-12-31",
-   "score": 87,
+   "score": 79,
    "signal": {
     "code": "STRONG_BUY",
     "label": "ACHAT FORT"
@@ -25,7 +25,7 @@
     },
     {
      "label": "Momentum",
-     "pts": 20,
+     "pts": 13,
      "max": 25
     },
     {
@@ -40,27 +40,27 @@
     },
     {
      "label": "Volume",
-     "pts": 2,
+     "pts": 1,
      "max": 10
     }
    ],
-   "rsi": 62.5,
-   "mom7": 2.17,
-   "mom30": 21.87,
-   "volRatio": 0.96,
-   "ema20": 370.98,
-   "ema50": 354.82,
-   "macdHist": 3.894
+   "rsi": 60,
+   "mom7": -2.8,
+   "mom30": 16.93,
+   "volRatio": 0.88,
+   "ema20": 372.68,
+   "ema50": 356.15,
+   "macdHist": 2.349
   },
   {
    "symbol": "PLTR",
    "name": "Palantir",
    "market": "US",
    "cur": "$",
-   "price": 212.92,
-   "changePct": 2.11,
+   "price": 210.96,
+   "changePct": -0.92,
    "lastDate": "2026-12-31",
-   "score": 82,
+   "score": 78,
    "signal": {
     "code": "STRONG_BUY",
     "label": "ACHAT FORT"
@@ -73,7 +73,7 @@
     },
     {
      "label": "Momentum",
-     "pts": 23,
+     "pts": 19,
      "max": 25
     },
     {
@@ -92,109 +92,13 @@
      "max": 10
     }
    ],
-   "rsi": 70.6,
-   "mom7": 3.57,
-   "mom30": 22.81,
-   "volRatio": 0.98,
-   "ema20": 194.8,
-   "ema50": 185.42,
-   "macdHist": 2.2632
-  },
-  {
-   "symbol": "AMZN",
-   "name": "Amazon",
-   "market": "US",
-   "cur": "$",
-   "price": 271.84,
-   "changePct": -0.78,
-   "lastDate": "2026-12-31",
-   "score": 78,
-   "signal": {
-    "code": "STRONG_BUY",
-    "label": "ACHAT FORT"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 30,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 11,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 15,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 1,
-     "max": 10
-    }
-   ],
-   "rsi": 60.4,
-   "mom7": -0.46,
-   "mom30": 5.9,
-   "volRatio": 0.91,
-   "ema20": 264.66,
-   "ema50": 260.23,
-   "macdHist": 1.701
-  },
-  {
-   "symbol": "V",
-   "name": "Visa",
-   "market": "US",
-   "cur": "$",
-   "price": 443.11,
-   "changePct": -0.85,
-   "lastDate": "2026-12-31",
-   "score": 77,
-   "signal": {
-    "code": "STRONG_BUY",
-    "label": "ACHAT FORT"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 30,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 11,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 15,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 1,
-     "max": 10
-    }
-   ],
-   "rsi": 61.6,
-   "mom7": 0.56,
-   "mom30": 2.81,
-   "volRatio": 0.85,
-   "ema20": 434.18,
-   "ema50": 421.3,
-   "macdHist": 1.1476
+   "rsi": 68.1,
+   "mom7": 1.47,
+   "mom30": 23.55,
+   "volRatio": 0.95,
+   "ema20": 196.34,
+   "ema50": 186.43,
+   "macdHist": 1.8666
   },
   {
    "symbol": "AIR",
@@ -293,12 +197,12 @@
    "macdHist": 0.4922
   },
   {
-   "symbol": "META",
-   "name": "Meta",
+   "symbol": "AMZN",
+   "name": "Amazon",
    "market": "US",
    "cur": "$",
-   "price": 705.19,
-   "changePct": -2.34,
+   "price": 269.99,
+   "changePct": -0.68,
    "lastDate": "2026-12-31",
    "score": 75,
    "signal": {
@@ -313,7 +217,7 @@
     },
     {
      "label": "Momentum",
-     "pts": 10,
+     "pts": 9,
      "max": 25
     },
     {
@@ -332,23 +236,119 @@
      "max": 10
     }
    ],
-   "rsi": 57,
-   "mom7": -4.06,
-   "mom30": 11.79,
-   "volRatio": 0.83,
-   "ema20": 691.27,
-   "ema50": 668.28,
-   "macdHist": 2.922
+   "rsi": 57.9,
+   "mom7": -1.7,
+   "mom30": 6.21,
+   "volRatio": 0.84,
+   "ema20": 265.17,
+   "ema50": 260.62,
+   "macdHist": 1.2293
+  },
+  {
+   "symbol": "META",
+   "name": "Meta",
+   "market": "US",
+   "cur": "$",
+   "price": 701.2,
+   "changePct": -0.57,
+   "lastDate": "2026-12-31",
+   "score": 74,
+   "signal": {
+    "code": "STRONG_BUY",
+    "label": "ACHAT FORT"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 30,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 9,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 20,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 15,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 0,
+     "max": 10
+    }
+   ],
+   "rsi": 55.6,
+   "mom7": -4.18,
+   "mom30": 10.63,
+   "volRatio": 0.79,
+   "ema20": 692.22,
+   "ema50": 669.57,
+   "macdHist": 0.6159
+  },
+  {
+   "symbol": "V",
+   "name": "Visa",
+   "market": "US",
+   "cur": "$",
+   "price": 434.89,
+   "changePct": -1.86,
+   "lastDate": "2026-12-31",
+   "score": 72,
+   "signal": {
+    "code": "STRONG_BUY",
+    "label": "ACHAT FORT"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 30,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 7,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 20,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 15,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 0,
+     "max": 10
+    }
+   ],
+   "rsi": 53.1,
+   "mom7": -1.73,
+   "mom30": 1.32,
+   "volRatio": 0.78,
+   "ema20": 434.24,
+   "ema50": 421.83,
+   "macdHist": 0.3203
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "market": "US",
    "cur": "$",
-   "price": 387.54,
-   "changePct": 0.86,
+   "price": 391.33,
+   "changePct": 0.98,
    "lastDate": "2026-12-31",
-   "score": 69,
+   "score": 68,
    "signal": {
     "code": "BUY",
     "label": "ACHAT"
@@ -361,7 +361,7 @@
     },
     {
      "label": "Momentum",
-     "pts": 4,
+     "pts": 3,
      "max": 25
     },
     {
@@ -380,13 +380,13 @@
      "max": 10
     }
    ],
-   "rsi": 52.4,
-   "mom7": -1.05,
-   "mom30": -6.62,
-   "volRatio": 0.77,
-   "ema20": 383.49,
-   "ema50": 381.19,
-   "macdHist": 1.4627
+   "rsi": 54.2,
+   "mom7": -1.98,
+   "mom30": -6.32,
+   "volRatio": 0.75,
+   "ema20": 384.24,
+   "ema50": 381.59,
+   "macdHist": 1.5051
   },
   {
    "symbol": "TTE",
@@ -437,54 +437,6 @@
    "macdHist": 0.4828
   },
   {
-   "symbol": "XOM",
-   "name": "ExxonMobil",
-   "market": "US",
-   "cur": "$",
-   "price": 161.81,
-   "changePct": -0.63,
-   "lastDate": "2026-12-31",
-   "score": 63,
-   "signal": {
-    "code": "BUY",
-    "label": "ACHAT"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 18,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 13,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 9,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 3,
-     "max": 10
-    }
-   ],
-   "rsi": 54.3,
-   "mom7": 2.53,
-   "mom30": -0.2,
-   "volRatio": 1.02,
-   "ema20": 158.93,
-   "ema50": 161.62,
-   "macdHist": 1.4118
-  },
-  {
    "symbol": "SAP",
    "name": "SAP",
    "market": "EU",
@@ -533,12 +485,12 @@
    "macdHist": 1.5615
   },
   {
-   "symbol": "AMD",
-   "name": "AMD",
+   "symbol": "XOM",
+   "name": "ExxonMobil",
    "market": "US",
    "cur": "$",
-   "price": 473.05,
-   "changePct": -0.82,
+   "price": 162.83,
+   "changePct": 0.63,
    "lastDate": "2026-12-31",
    "score": 60,
    "signal": {
@@ -548,12 +500,12 @@
    "parts": [
     {
      "label": "Tendance",
-     "pts": 10,
+     "pts": 18,
      "max": 30
     },
     {
      "label": "Momentum",
-     "pts": 15,
+     "pts": 12,
      "max": 25
     },
     {
@@ -563,22 +515,22 @@
     },
     {
      "label": "MACD",
-     "pts": 15,
+     "pts": 9,
      "max": 15
     },
     {
      "label": "Volume",
-     "pts": 0,
+     "pts": 2,
      "max": 10
     }
    ],
-   "rsi": 50.3,
-   "mom7": 0.65,
-   "mom30": 8.92,
-   "volRatio": 0.68,
-   "ema20": 470.12,
-   "ema50": 482.68,
-   "macdHist": 4.961
+   "rsi": 56.1,
+   "mom7": 2.07,
+   "mom30": -1.01,
+   "volRatio": 0.93,
+   "ema20": 159.3,
+   "ema50": 161.67,
+   "macdHist": 1.4301
   },
   {
    "symbol": "ASML",
@@ -725,150 +677,6 @@
    "macdHist": 1.664
   },
   {
-   "symbol": "NFLX",
-   "name": "Netflix",
-   "market": "US",
-   "cur": "$",
-   "price": 62.28,
-   "changePct": -1.19,
-   "lastDate": "2026-12-31",
-   "score": 55,
-   "signal": {
-    "code": "BUY",
-    "label": "ACHAT"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 10,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 7,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 15,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 3,
-     "max": 10
-    }
-   ],
-   "rsi": 50.9,
-   "mom7": -1.89,
-   "mom30": 3.02,
-   "volRatio": 1.02,
-   "ema20": 62.07,
-   "ema50": 63.24,
-   "macdHist": 0.446
-  },
-  {
-   "symbol": "SPY",
-   "name": "S&P 500 (ETF SPY)",
-   "market": "ETF",
-   "cur": "$",
-   "price": 729.61,
-   "changePct": -0.9,
-   "lastDate": "2026-12-31",
-   "score": 55,
-   "signal": {
-    "code": "BUY",
-    "label": "ACHAT"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 10,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 9,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 15,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 1,
-     "max": 10
-    }
-   ],
-   "rsi": 50.8,
-   "mom7": 0.15,
-   "mom30": -0.3,
-   "volRatio": 0.89,
-   "ema20": 727.01,
-   "ema50": 734.61,
-   "macdHist": 3.5777
-  },
-  {
-   "symbol": "QQQ",
-   "name": "Nasdaq 100 (ETF QQQ)",
-   "market": "ETF",
-   "cur": "$",
-   "price": 669.63,
-   "changePct": -0.75,
-   "lastDate": "2026-12-31",
-   "score": 55,
-   "signal": {
-    "code": "BUY",
-    "label": "ACHAT"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 10,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 10,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 15,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 0,
-     "max": 10
-    }
-   ],
-   "rsi": 51.9,
-   "mom7": 0.24,
-   "mom30": 2.11,
-   "volRatio": 0.78,
-   "ema20": 664.77,
-   "ema50": 672.87,
-   "macdHist": 3.8356
-  },
-  {
    "symbol": "OR",
    "name": "L'Oréal",
    "market": "FR",
@@ -915,6 +723,54 @@
    "ema20": 453.15,
    "ema50": 442.29,
    "macdHist": -1.4132
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "market": "US",
+   "cur": "$",
+   "price": 62.28,
+   "changePct": 0,
+   "lastDate": "2026-12-31",
+   "score": 52,
+   "signal": {
+    "code": "WATCH",
+    "label": "SURVEILLER"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 10,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 5,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 20,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 15,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 2,
+     "max": 10
+    }
+   ],
+   "rsi": 50.9,
+   "mom7": -4.59,
+   "mom30": 2.03,
+   "volRatio": 0.95,
+   "ema20": 62.09,
+   "ema50": 63.21,
+   "macdHist": 0.3047
   },
   {
    "symbol": "AI",
@@ -965,14 +821,14 @@
    "macdHist": -0.0328
   },
   {
-   "symbol": "MSFT",
-   "name": "Microsoft",
+   "symbol": "AMD",
+   "name": "AMD",
    "market": "US",
    "cur": "$",
-   "price": 462.17,
-   "changePct": 0.07,
+   "price": 465.52,
+   "changePct": -1.59,
    "lastDate": "2026-12-31",
-   "score": 47,
+   "score": 42,
    "signal": {
     "code": "WATCH",
     "label": "SURVEILLER"
@@ -980,7 +836,7 @@
    "parts": [
     {
      "label": "Tendance",
-     "pts": 10,
+     "pts": 0,
      "max": 30
     },
     {
@@ -995,83 +851,35 @@
     },
     {
      "label": "MACD",
-     "pts": 9,
+     "pts": 15,
      "max": 15
     },
     {
      "label": "Volume",
-     "pts": 1,
+     "pts": 0,
      "max": 10
     }
    ],
-   "rsi": 47.7,
-   "mom7": 0.78,
-   "mom30": -6.44,
-   "volRatio": 0.89,
-   "ema20": 461.36,
-   "ema50": 478.1,
-   "macdHist": 4.6938
+   "rsi": 48.8,
+   "mom7": -3.96,
+   "mom30": 6.05,
+   "volRatio": 0.64,
+   "ema20": 469.68,
+   "ema50": 482.01,
+   "macdHist": 3.3266
   },
   {
-   "symbol": "LLY",
-   "name": "Eli Lilly",
-   "market": "US",
+   "symbol": "QQQ",
+   "name": "Nasdaq 100 (ETF QQQ)",
+   "market": "ETF",
    "cur": "$",
-   "price": 1339.25,
-   "changePct": -0.82,
+   "price": 662.72,
+   "changePct": -1.03,
    "lastDate": "2026-12-31",
    "score": 40,
    "signal": {
     "code": "WATCH",
     "label": "SURVEILLER"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 12,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 8,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 20,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 0,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 1,
-     "max": 10
-    }
-   ],
-   "rsi": 45.5,
-   "mom7": 0.74,
-   "mom30": -4.98,
-   "volRatio": 0.86,
-   "ema20": 1352.93,
-   "ema50": 1339.68,
-   "macdHist": -2.3901
-  },
-  {
-   "symbol": "AAPL",
-   "name": "Apple",
-   "market": "US",
-   "cur": "$",
-   "price": 339.98,
-   "changePct": -1,
-   "lastDate": "2026-12-31",
-   "score": 37,
-   "signal": {
-    "code": "AVOID",
-    "label": "ÉVITER"
    },
    "parts": [
     {
@@ -1091,30 +899,30 @@
     },
     {
      "label": "MACD",
-     "pts": 9,
+     "pts": 15,
      "max": 15
     },
     {
      "label": "Volume",
-     "pts": 3,
+     "pts": 0,
      "max": 10
     }
    ],
-   "rsi": 46.8,
-   "mom7": -0.73,
-   "mom30": -5.31,
-   "volRatio": 1.04,
-   "ema20": 342.1,
-   "ema50": 342.18,
-   "macdHist": 0.5867
+   "rsi": 49,
+   "mom7": -2.4,
+   "mom30": 0.2,
+   "volRatio": 0.75,
+   "ema20": 664.58,
+   "ema50": 672.48,
+   "macdHist": 2.5754
   },
   {
-   "symbol": "GOOGL",
-   "name": "Alphabet",
-   "market": "US",
+   "symbol": "SPY",
+   "name": "S&P 500 (ETF SPY)",
+   "market": "ETF",
    "cur": "$",
-   "price": 282.05,
-   "changePct": -1.23,
+   "price": 723.25,
+   "changePct": -0.87,
    "lastDate": "2026-12-31",
    "score": 35,
    "signal": {
@@ -1144,27 +952,27 @@
     },
     {
      "label": "Volume",
-     "pts": 0,
+     "pts": 1,
      "max": 10
     }
    ],
-   "rsi": 47.3,
-   "mom7": -2.64,
-   "mom30": 1.29,
-   "volRatio": 0.83,
-   "ema20": 284.07,
-   "ema50": 293.36,
-   "macdHist": 1.8018
+   "rsi": 47.4,
+   "mom7": -1.82,
+   "mom30": -1.67,
+   "volRatio": 0.86,
+   "ema20": 726.66,
+   "ema50": 734.17,
+   "macdHist": 2.5331
   },
   {
-   "symbol": "NVDA",
-   "name": "NVIDIA",
+   "symbol": "MSFT",
+   "name": "Microsoft",
    "market": "US",
    "cur": "$",
-   "price": 136.67,
-   "changePct": -2.46,
+   "price": 457.14,
+   "changePct": -1.09,
    "lastDate": "2026-12-31",
-   "score": 28,
+   "score": 33,
    "signal": {
     "code": "AVOID",
     "label": "ÉVITER"
@@ -1177,12 +985,12 @@
     },
     {
      "label": "Momentum",
-     "pts": 9,
+     "pts": 3,
      "max": 25
     },
     {
      "label": "RSI",
-     "pts": 10,
+     "pts": 20,
      "max": 20
     },
     {
@@ -1196,23 +1004,23 @@
      "max": 10
     }
    ],
-   "rsi": 43.8,
-   "mom7": 2.06,
-   "mom30": -7.23,
-   "volRatio": 0.77,
-   "ema20": 140.33,
-   "ema50": 158.81,
-   "macdHist": 2.9567
+   "rsi": 45.1,
+   "mom7": -1.75,
+   "mom30": -5.61,
+   "volRatio": 0.82,
+   "ema20": 460.96,
+   "ema50": 477.28,
+   "macdHist": 4.1619
   },
   {
-   "symbol": "JPM",
-   "name": "JPMorgan",
+   "symbol": "GOOGL",
+   "name": "Alphabet",
    "market": "US",
    "cur": "$",
-   "price": 308.22,
-   "changePct": -0.95,
+   "price": 280.82,
+   "changePct": -0.44,
    "lastDate": "2026-12-31",
-   "score": 27,
+   "score": 31,
    "signal": {
     "code": "AVOID",
     "label": "ÉVITER"
@@ -1225,7 +1033,103 @@
     },
     {
      "label": "Momentum",
-     "pts": 6,
+     "pts": 2,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 20,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 9,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 0,
+     "max": 10
+    }
+   ],
+   "rsi": 46.4,
+   "mom7": -3.66,
+   "mom30": -4.9,
+   "volRatio": 0.78,
+   "ema20": 283.76,
+   "ema50": 292.87,
+   "macdHist": 1.2597
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly",
+   "market": "US",
+   "cur": "$",
+   "price": 1325.04,
+   "changePct": -1.06,
+   "lastDate": "2026-12-31",
+   "score": 27,
+   "signal": {
+    "code": "AVOID",
+    "label": "ÉVITER"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 12,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 5,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 10,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 0,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 0,
+     "max": 10
+    }
+   ],
+   "rsi": 41.9,
+   "mom7": -0.67,
+   "mom30": -5.48,
+   "volRatio": 0.79,
+   "ema20": 1350.25,
+   "ema50": 1339.11,
+   "macdHist": -2.6736
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "market": "US",
+   "cur": "$",
+   "price": 337.09,
+   "changePct": -0.85,
+   "lastDate": "2026-12-31",
+   "score": 25,
+   "signal": {
+    "code": "AVOID",
+    "label": "ÉVITER"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 0,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 4,
      "max": 25
     },
     {
@@ -1244,13 +1148,61 @@
      "max": 10
     }
    ],
-   "rsi": 45,
-   "mom7": -0.09,
-   "mom30": -5.42,
-   "volRatio": 0.99,
-   "ema20": 309.9,
-   "ema50": 319.23,
-   "macdHist": 1.9114
+   "rsi": 43.8,
+   "mom7": -1.89,
+   "mom30": -3.96,
+   "volRatio": 0.96,
+   "ema20": 341.62,
+   "ema50": 341.98,
+   "macdHist": 0.2807
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan",
+   "market": "US",
+   "cur": "$",
+   "price": 305.2,
+   "changePct": -0.98,
+   "lastDate": "2026-12-31",
+   "score": 23,
+   "signal": {
+    "code": "AVOID",
+    "label": "ÉVITER"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 0,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 3,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 10,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 9,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 1,
+     "max": 10
+    }
+   ],
+   "rsi": 41.8,
+   "mom7": -1.73,
+   "mom30": -6.07,
+   "volRatio": 0.9,
+   "ema20": 309.45,
+   "ema50": 318.68,
+   "macdHist": 1.571
   },
   {
    "symbol": "MC",
@@ -1301,60 +1253,12 @@
    "macdHist": 0.0094
   },
   {
-   "symbol": "CRM",
-   "name": "Salesforce",
+   "symbol": "NVDA",
+   "name": "NVIDIA",
    "market": "US",
    "cur": "$",
-   "price": 152.95,
-   "changePct": -2.14,
-   "lastDate": "2026-12-31",
-   "score": 19,
-   "signal": {
-    "code": "AVOID",
-    "label": "ÉVITER"
-   },
-   "parts": [
-    {
-     "label": "Tendance",
-     "pts": 0,
-     "max": 30
-    },
-    {
-     "label": "Momentum",
-     "pts": 3,
-     "max": 25
-    },
-    {
-     "label": "RSI",
-     "pts": 5,
-     "max": 20
-    },
-    {
-     "label": "MACD",
-     "pts": 9,
-     "max": 15
-    },
-    {
-     "label": "Volume",
-     "pts": 2,
-     "max": 10
-    }
-   ],
-   "rsi": 24.8,
-   "mom7": -1.2,
-   "mom30": -22,
-   "volRatio": 0.97,
-   "ema20": 166.15,
-   "ema50": 186.49,
-   "macdHist": 0.8504
-  },
-  {
-   "symbol": "COIN",
-   "name": "Coinbase",
-   "market": "US",
-   "cur": "$",
-   "price": 93.3,
-   "changePct": -3.22,
+   "price": 134.98,
+   "changePct": -1.24,
    "lastDate": "2026-12-31",
    "score": 19,
    "signal": {
@@ -1388,23 +1292,119 @@
      "max": 10
     }
    ],
-   "rsi": 39.5,
-   "mom7": -3.81,
-   "mom30": -11.98,
-   "volRatio": 0.82,
-   "ema20": 99.75,
-   "ema50": 117.18,
-   "macdHist": 1.8792
+   "rsi": 42.6,
+   "mom7": -3.6,
+   "mom30": -14.05,
+   "volRatio": 0.72,
+   "ema20": 139.82,
+   "ema50": 157.88,
+   "macdHist": 2.512
+  },
+  {
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "market": "US",
+   "cur": "$",
+   "price": 94.48,
+   "changePct": 1.26,
+   "lastDate": "2026-12-31",
+   "score": 19,
+   "signal": {
+    "code": "AVOID",
+    "label": "ÉVITER"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 0,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 0,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 10,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 9,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 0,
+     "max": 10
+    }
+   ],
+   "rsi": 40.9,
+   "mom7": -6.65,
+   "mom30": -14.85,
+   "volRatio": 0.78,
+   "ema20": 99.25,
+   "ema50": 116.29,
+   "macdHist": 1.71
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "market": "US",
+   "cur": "$",
+   "price": 152.34,
+   "changePct": -0.4,
+   "lastDate": "2026-12-31",
+   "score": 18,
+   "signal": {
+    "code": "AVOID",
+    "label": "ÉVITER"
+   },
+   "parts": [
+    {
+     "label": "Tendance",
+     "pts": 0,
+     "max": 30
+    },
+    {
+     "label": "Momentum",
+     "pts": 3,
+     "max": 25
+    },
+    {
+     "label": "RSI",
+     "pts": 5,
+     "max": 20
+    },
+    {
+     "label": "MACD",
+     "pts": 9,
+     "max": 15
+    },
+    {
+     "label": "Volume",
+     "pts": 1,
+     "max": 10
+    }
+   ],
+   "rsi": 24.4,
+   "mom7": -1.44,
+   "mom30": -20.42,
+   "volRatio": 0.88,
+   "ema20": 164.84,
+   "ema50": 185.15,
+   "macdHist": 0.9388
   },
   {
    "symbol": "UBER",
    "name": "Uber",
    "market": "US",
    "cur": "$",
-   "price": 58.27,
-   "changePct": -1,
+   "price": 58.28,
+   "changePct": 0.02,
    "lastDate": "2026-12-31",
-   "score": 17,
+   "score": 15,
    "signal": {
     "code": "AVOID",
     "label": "ÉVITER"
@@ -1432,17 +1432,17 @@
     },
     {
      "label": "Volume",
-     "pts": 3,
+     "pts": 1,
      "max": 10
     }
    ],
-   "rsi": 33,
-   "mom7": -4.49,
-   "mom30": -12.36,
-   "volRatio": 1.01,
-   "ema20": 61.27,
-   "ema50": 64.24,
-   "macdHist": 0.0927
+   "rsi": 33.1,
+   "mom7": -5.17,
+   "mom30": -11.13,
+   "volRatio": 0.9,
+   "ema20": 60.98,
+   "ema50": 64.01,
+   "macdHist": 0.0436
   }
  ]
 }
